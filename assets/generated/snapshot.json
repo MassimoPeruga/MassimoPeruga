@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14",
+  "capturedAt": "2026-12-16",
   "data": {
     "user": {
       "contributionsCollection": {
@@ -2408,6 +2408,18 @@
                 },
                 {
                   "date": "2026-12-14",
+                  "contributionCount": 0,
+                  "color": "#ebedf0",
+                  "contributionLevel": "NONE"
+                },
+                {
+                  "date": "2026-12-15",
+                  "contributionCount": 0,
+                  "color": "#ebedf0",
+                  "contributionLevel": "NONE"
+                },
+                {
+                  "date": "2026-12-16",
                   "contributionCount": 0,
                   "color": "#ebedf0",
                   "contributionLevel": "NONE"
